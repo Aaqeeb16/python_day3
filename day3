@@ -1,0 +1,583 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "07cd87b2-fb1d-462e-a9b9-a6154fcb648e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "David Jones\n"
+     ]
+    }
+   ],
+   "source": [
+    "fullname=\"David Jones\"\n",
+    "print(fullname)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "9a8fd3fb-18ee-43ab-aa59-aae58cbceb1c",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "David Jones\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(fullname.title())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "7bc36f4c-6218-4d86-9d9c-7364503352a2",
+   "metadata": {},
+   "outputs": [
+    {
+     "ename": "AttributeError",
+     "evalue": "'str' object has no attribute 'Upper'",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+      "\u001b[0;31mAttributeError\u001b[0m                            Traceback (most recent call last)",
+      "Input \u001b[0;32mIn [6]\u001b[0m, in \u001b[0;36m<cell line: 1>\u001b[0;34m()\u001b[0m\n\u001b[0;32m----> 1\u001b[0m \u001b[38;5;28mprint\u001b[39m(\u001b[43mfullname\u001b[49m\u001b[38;5;241;43m.\u001b[39;49m\u001b[43mUpper\u001b[49m())\n",
+      "\u001b[0;31mAttributeError\u001b[0m: 'str' object has no attribute 'Upper'"
+     ]
+    }
+   ],
+   "source": [
+    "print(fullname.Upper())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "89fb68c0-9c3f-430a-9ad1-62e7226036e2",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "David jones\n",
+      "David Jones\n"
+     ]
+    },
+    {
+     "ename": "AttributeError",
+     "evalue": "'str' object has no attribute 'UpperCase'",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+      "\u001b[0;31mAttributeError\u001b[0m                            Traceback (most recent call last)",
+      "Input \u001b[0;32mIn [7]\u001b[0m, in \u001b[0;36m<cell line: 4>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      2\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname)\n\u001b[1;32m      3\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname\u001b[38;5;241m.\u001b[39mtitle())\n\u001b[0;32m----> 4\u001b[0m \u001b[38;5;28mprint\u001b[39m(\u001b[43mfullname\u001b[49m\u001b[38;5;241;43m.\u001b[39;49m\u001b[43mUpperCase\u001b[49m())\n\u001b[1;32m      5\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname\u001b[38;5;241m.\u001b[39mLowerCase())\n",
+      "\u001b[0;31mAttributeError\u001b[0m: 'str' object has no attribute 'UpperCase'"
+     ]
+    }
+   ],
+   "source": [
+    "fullname=\"David jones\"\n",
+    "print(fullname)\n",
+    "print(fullname.title())\n",
+    "print(fullname.UpperCase())\n",
+    "print(fullname.LowerCase())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "609c3cde-b2cb-4e32-9167-87b2bec77f47",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "David jones\n",
+      "David Jones\n"
+     ]
+    },
+    {
+     "ename": "AttributeError",
+     "evalue": "'str' object has no attribute 'upperCase'",
+     "output_type": "error",
+     "traceback": [
+      "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+      "\u001b[0;31mAttributeError\u001b[0m                            Traceback (most recent call last)",
+      "Input \u001b[0;32mIn [8]\u001b[0m, in \u001b[0;36m<cell line: 4>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      2\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname)\n\u001b[1;32m      3\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname\u001b[38;5;241m.\u001b[39mtitle())\n\u001b[0;32m----> 4\u001b[0m \u001b[38;5;28mprint\u001b[39m(\u001b[43mfullname\u001b[49m\u001b[38;5;241;43m.\u001b[39;49m\u001b[43mupperCase\u001b[49m())\n\u001b[1;32m      5\u001b[0m \u001b[38;5;28mprint\u001b[39m(fullname\u001b[38;5;241m.\u001b[39mlowerCase())\n",
+      "\u001b[0;31mAttributeError\u001b[0m: 'str' object has no attribute 'upperCase'"
+     ]
+    }
+   ],
+   "source": [
+    "fullname=\"David jones\"\n",
+    "print(fullname)\n",
+    "print(fullname.title())\n",
+    "print(fullname.upperCase())\n",
+    "print(fullname.lowerCase())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "85f91fb6-57b5-4b82-80fa-60573843ce8e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "David jones\n",
+      "David Jones\n",
+      "DAVID JONES\n",
+      "david jones\n"
+     ]
+    }
+   ],
+   "source": [
+    "fullname=\"David jones\"\n",
+    "print(fullname)\n",
+    "print(fullname.title())\n",
+    "print(fullname.upper())\n",
+    "print(fullname.lower())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "41add13c-c489-4e5e-96a5-ad722f4d579e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "syeda.khubra\n"
+     ]
+    }
+   ],
+   "source": [
+    "first_name='syeda'\n",
+    "last_name='khubra'\n",
+    "fullname=f\"{first_name}.{last_name}\"\n",
+    "print(fullname)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "ed9ce292-7003-4222-aed5-e2642863a5bf",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Fav_programming_language:\n",
+      "python\n",
+      "java\n",
+      "javascript\n",
+      "c\n",
+      "c++\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Fav_programming_language:\\npython\\njava\\njavascript\\nc\\nc++\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "cebaf547-8430-4f48-887c-d8a94ee35eac",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Fav_programming_language:\n",
+      "\tpython\n",
+      "\tjava\n",
+      "\tjavascript\n",
+      "\tc\n",
+      "\tc++\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"Fav_programming_language:\\n\\tpython\\n\\tjava\\n\\tjavascript\\n\\tc\\n\\tc++\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "03c95883-8191-4452-81ee-6446067d762f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "python\n",
+      "  python\n",
+      "python_remo    \n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"python\"\n",
+    "print(name)\n",
+    "name1=\"  python\"\n",
+    "print(name1)\n",
+    "name2=\"python_remo    \"\n",
+    "print(name2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "cb3d5b5d-7753-455c-a25b-a6ccb1af6b8a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "python\n",
+      "  python\n",
+      "python_remo    \n"
+     ]
+    }
+   ],
+   "source": [
+    "name=\"python\"\n",
+    "print(name)\n",
+    "name1.lstrip()\n",
+    "print(name1)\n",
+    "name2.rstrip()\n",
+    "print(name2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "4a128858-a43b-414d-bf8c-df499b3bb8cb",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'python_remo'"
+      ]
+     },
+     "execution_count": 20,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "name=\"python\"\n",
+    "name1.lstrip()\n",
+    "name2.rstrip()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "74101f1a-e336-4b92-b636-241303e78ca5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      " python \n"
+     ]
+    },
+    {
+     "data": {
+      "text/plain": [
+       "'python'"
+      ]
+     },
+     "execution_count": 21,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "name3=\" python \"\n",
+    "print(name3)\n",
+    "name3.strip()"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "c2db886b-eee0-44ec-9b06-e9287227d387",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "145\n"
+     ]
+    },
+    {
+     "data": {
+      "text/plain": [
+       "int"
+      ]
+     },
+     "execution_count": 22,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "#integers\n",
+    "num=145\n",
+    "print(num)\n",
+    "type(num)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "87d5665b-22a1-4e6e-b5bf-e9b2946562b8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "0.9\n"
+     ]
+    },
+    {
+     "data": {
+      "text/plain": [
+       "float"
+      ]
+     },
+     "execution_count": 23,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "#float\n",
+    "test=0.9\n",
+    "print(test)\n",
+    "type(test)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "b99a7253-1065-48ab-b94a-7237891101ef",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "asmaa\n",
+      "ramu\n"
+     ]
+    }
+   ],
+   "source": [
+    "name1='asmaa'\n",
+    "name2=\"ramu\"\n",
+    "print(name1)\n",
+    "print(name2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "b233a668-502e-4e9d-84ef-8f9f98b588da",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "The Zen of Python, by Tim Peters\n",
+      "\n",
+      "Beautiful is better than ugly.\n",
+      "Explicit is better than implicit.\n",
+      "Simple is better than complex.\n",
+      "Complex is better than complicated.\n",
+      "Flat is better than nested.\n",
+      "Sparse is better than dense.\n",
+      "Readability counts.\n",
+      "Special cases aren't special enough to break the rules.\n",
+      "Although practicality beats purity.\n",
+      "Errors should never pass silently.\n",
+      "Unless explicitly silenced.\n",
+      "In the face of ambiguity, refuse the temptation to guess.\n",
+      "There should be one-- and preferably only one --obvious way to do it.\n",
+      "Although that way may not be obvious at first unless you're Dutch.\n",
+      "Now is better than never.\n",
+      "Although never is often better than *right* now.\n",
+      "If the implementation is hard to explain, it's a bad idea.\n",
+      "If the implementation is easy to explain, it may be a good idea.\n",
+      "Namespaces are one honking great idea -- let's do more of those!\n"
+     ]
+    }
+   ],
+   "source": [
+    "import this"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "6a9acbc0-4712-4ad2-b520-64bab9800b55",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "271f5496-12ce-437f-b6a2-cf6e35146717",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "aa520c48-04ed-4724-864b-05c08c62b450",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1cb170bf-e2ba-4680-b672-e645b26e50ac",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b2f825a5-b0df-457e-9922-d1acc7fb944c",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0f7e3e8b-1aa0-465c-9484-2491ee94f3dd",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "be9314f2-3c61-44a1-acc9-426a41b0b347",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "3ead8ca9-be09-46ca-9d94-8525b3ec7d2e",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ae35f43d-770c-484f-84dd-edac9adddf3e",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8a58e4e5-12ad-40fb-af12-daded85d3307",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9ab6dea5-a22a-4b2d-82f9-48a46877f11c",
+   "metadata": {},
+   "source": [
+    "employee_names=[]\n",
+    "companies=[] \n",
+    "salaries=[] \n",
+    "taxes=[]\n",
+    "for i in range(2): \n",
+    "    name=input(\"Enter a employee name:\")\n",
+    "    company=input(\"Enter a company name:\") \n",
+    "    salary=int(input(\"Enter a salary:\")) \n",
+    "    tax = salary*2/100\n",
+    "    employee_names.append(name) \n",
+    "    companies.append(comapany) \n",
+    "    salaries.append(salary) \n",
+    "    taxes.append(tax) \n",
+    "    print(\"\\nEmployee name\\tCompany\\t\\tSalary\\t\\tTax\")\n",
+    "    print(\"------------------------------------------------------------------------------------------------------------------------------------\")\n",
+    "    for i in range(2):\n",
+    "        print(employee_name[i]+ \"\\t\\t\" +companies[i] +\"\\t\\t\" +str(salaries[i]) +\"\\t\\t\" +str(taxes[i]))\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "99102b80-674f-4cb9-ac26-ad1c8cc192e1",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "anaconda-2022.05-py39",
+   "language": "python",
+   "name": "conda-env-anaconda-2022.05-py39-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.9.12"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
